@@ -106,3 +106,7 @@ target/
 
 # testing
 /coverage
+
+# Gradle wrapper distributions
+gradle/wrapper/*.zip
+*.zip
